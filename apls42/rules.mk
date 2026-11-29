@@ -1,0 +1,8 @@
+SERIAL_DRIVER = vendor
+
+OLED_ENABLE = yes
+OLED_DRIVER = ssd1306
+SRC += oled.c
+
+ENCODER_ENABLE = yes
+ENCODER_MAP_ENABLE = yes
